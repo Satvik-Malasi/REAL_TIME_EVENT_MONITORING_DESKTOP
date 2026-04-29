@@ -1,0 +1,13 @@
+/home/claude/RunTimeMonitoringAdvanced/src/main/java/com/project/ui/PriceChartPanel.java
+/home/claude/RunTimeMonitoringAdvanced/src/main/java/com/project/ui/VolumeBarPanel.java
+/home/claude/RunTimeMonitoringAdvanced/src/main/java/com/project/ui/StockTickerPanel.java
+/home/claude/RunTimeMonitoringAdvanced/src/main/java/com/project/ui/DashboardWindow.java
+/home/claude/RunTimeMonitoringAdvanced/src/main/java/com/project/storage/DataStore.java
+/home/claude/RunTimeMonitoringAdvanced/src/main/java/com/project/processor/Consumer.java
+/home/claude/RunTimeMonitoringAdvanced/src/main/java/com/project/analytics/Analytic.java
+/home/claude/RunTimeMonitoringAdvanced/src/main/java/com/project/alerts/AlertEngine.java
+/home/claude/RunTimeMonitoringAdvanced/src/main/java/com/project/producer/Producer.java
+/home/claude/RunTimeMonitoringAdvanced/src/main/java/com/project/Main.java
+/home/claude/RunTimeMonitoringAdvanced/src/main/java/com/project/model/StockConfig.java
+/home/claude/RunTimeMonitoringAdvanced/src/main/java/com/project/model/Event.java
+/home/claude/RunTimeMonitoringAdvanced/src/main/java/com/project/model/Alert.java
